@@ -1,7 +1,0 @@
-# Public repo, served as a static site. Keep working files local.
-.claude/
-outreach/
-CLAUDE.md
-*.local.md
-.DS_Store
-_build/
