@@ -160,6 +160,7 @@
   footer .wrap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; font-family:var(--mono); font-size:13px; color:var(--muted); }
   footer a{ color:var(--muted); }
   footer a:hover{ color:var(--fg); }
+  .footer-right{ display:flex; align-items:center; gap:10px 18px; flex-wrap:wrap; }
 
   @media (prefers-reduced-motion: reduce){
     *, *::before, *::after{ animation:none !important; transition:none !important; }
@@ -375,7 +376,13 @@
 <footer>
   <div class="wrap">
     <p>© 2026 Rory Phillips</p>
-    <a href="mailto:rory.owain@gmail.com">Email</a>
+    <div class="footer-right">
+      <a href="/services/">Services</a>
+      <a href="/fractional-ai-officer/">Fractional AI Officer</a>
+      <a href="/ai-for-manufacturing/">AI for manufacturing</a>
+      <a href="/ai-for-distribution/">AI for wholesale &amp; distribution</a>
+      <a href="mailto:rory.owain@gmail.com">Email</a>
+    </div>
   </div>
 </footer>
 

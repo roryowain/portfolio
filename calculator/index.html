@@ -18,6 +18,46 @@
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B1220'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-16h-8z' fill='%23FFC53D'/%3E%3C/svg%3E" />
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://roryphillips.dev/calculator/#webpage",
+      "url": "https://roryphillips.dev/calculator/",
+      "name": "Ampere & Sons: Instant Electrical Quote Calculator, Manchester",
+      "description": "Family electricians in Manchester since 1987. Get an instant, itemised estimate for rewires, consumer units, EV chargers and more: no forms, no waiting.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "roryphillips.dev",
+        "url": "https://roryphillips.dev/"
+      },
+      "creator": {
+        "@id": "https://roryphillips.dev/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://roryphillips.dev/calculator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://roryphillips.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ampere & Sons quote calculator",
+          "item": "https://roryphillips.dev/calculator/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
 :root {
   --navy: #0B1220;
@@ -30,7 +70,7 @@
   --amber-2: #FFB000;
   --ink: #EDF1F9;
   --muted: #93A0BE;
-  --muted-2: #6E7A97;
+  --muted-2: #7B86A0;
   --ok: #4ADE80;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -479,7 +519,7 @@ footer.site {
   font-size: 0.76rem;
   color: var(--muted-2);
 }
-.credit-line a { color: var(--amber); text-decoration: none; }
+.credit-line a { color: var(--amber); text-decoration: underline; text-underline-offset: 2px; }
 .credit-line a:hover { text-decoration: underline; }
 
 @media (max-width: 480px) {
