@@ -1,17 +1,25 @@
 # Rory Phillips, AI for owner-managed businesses
 
-> Practical AI implementation for UK owner-managed businesses: a free AI readiness assessment, fixed-price audits, team training and a fractional AI officer retainer, with sector pages for construction, manufacturing and distribution, plus website concept builds for fictional clinic, roofing, restaurant, agency, ecommerce and electrical businesses.
+> Rory Phillips is a Cape Town-based engineer and independent consultant offering practical AI implementation to UK owner-managed businesses: a free AI readiness check, a fixed-price £3,500 AI Opportunity Audit, team training (£3,000 to £6,000) and a fractional AI officer retainer from £4,500 a month, with sector pages for construction, manufacturing and distribution, free tools and guides, plus website concept builds for fictional clinic, roofing, restaurant, agency, ecommerce and electrical businesses.
 
-Pages describe services and typical outcomes in general terms. No client results are guaranteed.
+Pages describe services and illustrative examples in general terms. Statistics are linked to their primary sources (DSIT, ONS, British Chambers of Commerce, Made Smarter, GOV.UK). No client results are claimed or guaranteed.
 
 ## Services
 
 - [Rory Phillips: hand-coded websites that load in under a second](https://roryphillips.dev/): Hand-coded websites for small businesses, and fractional AI officer services for established UK companies. Sub-second loads, no templates, automations priced in £/month saved.
 - [Fractional AI Officer for UK businesses: Rory Phillips](https://roryphillips.dev/fractional-ai-officer/): Fractional AI officer for owner-managed UK businesses. I automate quoting, reporting and invoice-chasing, and train your team to run it: priced in £/month saved.
 - [AI systems for owner-managed UK businesses: Rory Phillips](https://roryphillips.dev/services/): I find the manual work inside your business, price it in £/month, and install the systems that remove it. Free readiness check, £3,500 audit, fractional AI officer retainers from £4,500/mo.
-- [AI Readiness Audit](https://roryphillips.dev/assessment/)
-- [AI field notes: Rory Phillips](https://roryphillips.dev/ai-notes/): Working notes from helping owner-managed UK businesses put AI to work: automations built, hours saved, honest numbers, and the occasional dead end.
+- [Free AI readiness check for UK businesses](https://roryphillips.dev/assessment/): 12 questions, about 4 minutes, no signup; answers stay in the browser. Scoring method published on the page (0 to 3 points per answer, four bands).
+- [AI field notes: Rory Phillips](https://roryphillips.dev/ai-notes/): Working notes on putting AI to work in owner-managed UK businesses: what got built, how long it took, the numbers behind it, and the dead ends.
 - [Speed Rescue: a real speed-audit sample](https://roryphillips.dev/speed-rescue/): In July 2026 I audited 50+ UK trades websites on mobile. A third scored under 60/100. See the real numbers, a real sample breakdown, and get yours free.
+
+## Guides and tools
+
+- [How much does an AI consultant cost in the UK? 2026 prices](https://roryphillips.dev/ai-consultant-cost-uk/): Published prices from seven UK AI consultancies checked on 15 December 2026 (audits from £750, retainers £1,500 to £8,500 a month, day rates £950 to £1,500), ITJobsWatch contract rates, and a fractional AI officer costed against a full-time Head of AI with 2026/27 employer NI and pension.
+- [AI automation savings calculator](https://roryphillips.dev/ai-savings-calculator/): Works out the loaded hourly cost of staff (employer NI at 15% above £5,000, 3% minimum pension, 46.4 working weeks), what a manual task costs a month, and the net saving and payback of automating part of it. Method and worked example on the page.
+- [AI policy template for UK small businesses](https://roryphillips.dev/ai-policy-template/): A free two-page staff AI use policy to copy, with what UK GDPR and the ICO say (DPIAs, 72-hour breach reporting) and notes for construction, manufacturing and distribution. General information, not legal advice.
+- [AI grants and funding for UK small businesses: what is real in 2026](https://roryphillips.dev/ai-grants-uk/): Made Smarter Adoption terms region by region, the SME Technology Adoption Accelerator (discounts and training, not grants), Innovate UK, R&D tax relief and devolved support, checked against primary sources on 15 December 2026.
+- [About Rory Phillips](https://roryphillips.dev/about/): Background (MEng and MPhil in materials science, University of Manchester), how he works, and what can be checked on the site.
 
 ## Sector pages
 
