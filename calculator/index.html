@@ -14,7 +14,11 @@
 <meta property="og:description" content="Family electricians in Manchester since 1987. Get an instant, itemised estimate for rewires, consumer units, EV chargers and more: no forms, no waiting." />
 <meta property="og:url" content="https://roryphillips.dev/calculator/" />
 <meta property="og:image" content="https://roryphillips.dev/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="roryphillips.dev" />
 <meta property="og:locale" content="en_GB" />
+<meta name="twitter:card" content="summary_large_image" />
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B1220'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-16h-8z' fill='%23FFC53D'/%3E%3C/svg%3E" />
 
@@ -29,12 +33,11 @@
       "name": "Ampere & Sons: Instant Electrical Quote Calculator, Manchester",
       "description": "Family electricians in Manchester since 1987. Get an instant, itemised estimate for rewires, consumer units, EV chargers and more: no forms, no waiting.",
       "isPartOf": {
-        "@type": "WebSite",
-        "name": "roryphillips.dev",
-        "url": "https://roryphillips.dev/"
+        "@id": "https://roryphillips.dev/#website"
       },
+      "dateModified": "2026-10-16",
       "creator": {
-        "@id": "https://roryphillips.dev/#organization"
+        "@id": "https://roryphillips.dev/#person"
       }
     },
     {
@@ -56,6 +59,48 @@
       ]
     }
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://roryphillips.dev/#person",
+   "name": "Rory Phillips",
+   "url": "https://roryphillips.dev/about/",
+   "jobTitle": "Fractional AI officer and web developer",
+   "homeLocation": {
+    "@type": "Place",
+    "name": "Cape Town, South Africa"
+   },
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Manchester"
+   },
+   "knowsAbout": [
+    "AI adoption in small and mid-sized businesses",
+    "Business process automation",
+    "AI readiness assessment",
+    "Web development",
+    "Technical SEO"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/roryphillips/",
+    "https://github.com/roryowain"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://roryphillips.dev/#website",
+   "url": "https://roryphillips.dev/",
+   "name": "roryphillips.dev",
+   "publisher": {
+    "@id": "https://roryphillips.dev/#person"
+   }
+  }
+ ]
 }
 </script>
 <style>
@@ -168,7 +213,8 @@ header.site {
     var(--navy);
 }
 .hero-inner {
-  padding: 64px 0 44px;
+  padding-top: 64px;
+  padding-bottom: 44px;
   display: grid;
   gap: 28px;
 }
@@ -556,7 +602,7 @@ footer.site {
     <div>
       <p class="eyebrow">Domestic &amp; Rewire Specialists</p>
       <h1>Know the cost <span class="accent">before</span> you pick up the phone.</h1>
-      <p class="eyebrow" style="margin-top:6px;">Updated September 2026</p>
+      <p class="eyebrow" style="margin-top:16px;">Updated <time datetime="2026-10-16">October 2026</time></p>
       <p class="lede">Three generations of Manchester electricians, and one calculator that gives you a real, itemised estimate in seconds, not a callback.</p>
       <div class="hero-ctas">
         <a href="#calculator" class="btn btn-primary">Build my quote ↓</a>

@@ -6,7 +6,7 @@
 <title>Speed Rescue: a real speed-audit sample | Rory Phillips</title>
 <meta name="description" content="In July 2026 I audited 50+ UK trades websites on mobile. A third scored under 60/100. See the real numbers, a real sample breakdown, and get yours free.">
 <link rel="canonical" href="https://roryphillips.dev/speed-rescue/">
-<meta property="og:title" content="Speed Rescue: a real speed-audit sample">
+<meta property="og:title" content="Speed Rescue: a real speed-audit sample | Rory Phillips">
 <meta property="og:description" content="In July 2026 I audited 50+ UK trades websites on mobile. A third scored under 60/100. See the real numbers and get a free breakdown of your own site.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://roryphillips.dev/speed-rescue/">
@@ -29,10 +29,12 @@
       "name": "Speed Rescue: a real speed-audit sample | Rory Phillips",
       "description": "In July 2026 I audited 50+ UK trades websites on mobile. A third scored under 60/100. See the real numbers, a real sample breakdown, and get yours free.",
       "isPartOf": {
-        "@type": "WebSite",
-        "name": "roryphillips.dev",
-        "url": "https://roryphillips.dev/"
+        "@id": "https://roryphillips.dev/#website"
       },
+      "author": {
+        "@id": "https://roryphillips.dev/#person"
+      },
+      "dateModified": "2026-10-16",
       "about": {
         "@id": "https://roryphillips.dev/#organization"
       }
@@ -56,6 +58,48 @@
       ]
     }
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://roryphillips.dev/#person",
+   "name": "Rory Phillips",
+   "url": "https://roryphillips.dev/about/",
+   "jobTitle": "Fractional AI officer and web developer",
+   "homeLocation": {
+    "@type": "Place",
+    "name": "Cape Town, South Africa"
+   },
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Manchester"
+   },
+   "knowsAbout": [
+    "AI adoption in small and mid-sized businesses",
+    "Business process automation",
+    "AI readiness assessment",
+    "Web development",
+    "Technical SEO"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/roryphillips/",
+    "https://github.com/roryowain"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://roryphillips.dev/#website",
+   "url": "https://roryphillips.dev/",
+   "name": "roryphillips.dev",
+   "publisher": {
+    "@id": "https://roryphillips.dev/#person"
+   }
+  }
+ ]
 }
 </script>
 <style>
@@ -104,6 +148,7 @@
 
   .eyebrow{ font-family:var(--mono); font-size:12.5px; text-transform:uppercase; letter-spacing:0.09em; color:var(--muted); }
   .mono-label{ font-family:var(--mono); font-size:13px; color:var(--muted); }
+  h1 + .mono-label{ margin-top:16px; }
   h2{ font-size:clamp(26px,3.2vw,34px); letter-spacing:-0.025em; font-weight:700; }
   .section-lead{ max-width:62ch; font-size:16.5px; line-height:1.55; color:var(--muted); margin-top:14px; }
 
@@ -232,7 +277,7 @@
       <div class="hero-main">
         <p class="eyebrow">Speed audit · July 2026</p>
         <h1>Most trades websites fail the phone test.</h1>
-        <p class="mono-label">Updated September 2026</p>
+        <p class="mono-label">Updated <time datetime="2026-10-16">October 2026</time></p>
         <p class="hero-lead">In July 2026 I ran mobile speed audits (Google Lighthouse, mobile preset) on more than 50 UK trades websites: electricians, plumbers, builders, roofers, landscapers. Roughly a third scored under 60/100. The worst took 31.6 seconds to show its main content.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="mailto:rory.owain@gmail.com?subject=Free%20speed%20breakdown%20for%20%5Byour%20website%5D">Get my free breakdown</a>
